@@ -1,0 +1,88 @@
+.task-card {
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  width: 300px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.task-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Header */
+.task-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Title */
+.task-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* Icons container */
+.task-actions {
+  display: flex;
+  gap: 10px;
+}
+
+/* Icons */
+.icon {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Icon colors */
+.edit {
+  color: #288be9;
+}
+
+.complete {
+  color: green;
+}
+
+.delete {
+  color: red;
+}
+
+/* Hover effects */
+.icon:hover {
+  transform: scale(1.2);
+}
+
+/* Description */
+.task-desc {
+  margin: 10px 0;
+  color: #555;
+  font-size: 14px;
+}
+
+/* Footer */
+.task-footer {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Date */
+.task-date {
+  font-size: 12px;
+  color: #888;
+}
+
+/* Completed task style */
+.task-card.completed {
+  opacity: 0.6;
+  text-decoration: line-through;
+}
+
+/* Green tick when completed */
+.icon.complete.active {
+  color: green;
+}

@@ -1,0 +1,39 @@
+.input-card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  width: 300px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.input-card h3 {
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.input-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input-card input,
+.input-card textarea {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.input-card button {
+  background-color: #288be9;
+  color: white;
+  padding: 8px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.input-card button:hover {
+  background-color: #1f6fc1;
+}

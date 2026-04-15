@@ -1,0 +1,114 @@
+/* Register Page Styles */
+
+.page-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+    background-color: #f0f2f5;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  padding: 25px;
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+
+  /* Base shadow */
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+
+  /* Animation */
+  animation: glowBox 3s infinite alternate;
+}
+
+/* 🔥 Animated Border Effect */
+.container::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 12px;
+  background: linear-gradient(45deg, #00f, #0ff, #0f0, #ff0, #f00);
+  z-index: -1;
+  filter: blur(10px);
+  animation: borderRotate 6s linear infinite;
+}
+
+/* ✨ Title */
+.title {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* 📦 Inputs */
+.input-box {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.input-box input {
+  padding: 10px;
+  border: 1px solid grey;
+  border-radius: 6px;
+  outline: none;
+  transition: 0.3s;
+}
+
+/* Input focus animation */
+.input-box input:focus {
+  border-color: #288be9;
+  box-shadow: 0 0 8px #288be9;
+}
+
+/* 🔘 Button */
+.btn-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+.btn {
+  width: 80%;
+  padding: 10px;
+  background: linear-gradient(45deg, #288be9, #3d9ea1);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* 🚀 Button hover animation */
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #288be9, 0 0 25px #3d9ea1;
+}
+
+/* 💥 Button click */
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* 🔄 Border animation */
+@keyframes borderRotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* 🌟 Box glow animation */
+@keyframes glowBox {
+  0% {
+    box-shadow: 0 0 10px rgba(40, 139, 233, 0.3);
+  }
+  100% {
+    box-shadow: 0 0 25px rgba(40, 139, 233, 0.7);
+  }
+}

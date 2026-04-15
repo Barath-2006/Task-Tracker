@@ -1,0 +1,70 @@
+/* Navbar Container */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 15px;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo */
+.logo {
+  color: #288be9;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Links container */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Links */
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+/* Hover effect */
+.nav-links a:hover {
+  color: #288be9;
+}
+
+/* Active feel (optional improvement) */
+.nav-links a:active {
+  transform: scale(0.95);
+}
+
+/* Username */
+.user {
+  font-weight: bold;
+  color: #288be9;
+}
+
+/* Logout Button */
+.logout-btn {
+  padding: 6px 12px;
+  background-color: #288be9;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Button hover */
+.logout-btn:hover {
+  background-color: #1f6fc1;
+  box-shadow: 0 0 8px rgba(40, 139, 233, 0.6);
+}
+
+/* Button click */
+.logout-btn:active {
+  transform: scale(0.95);
+}

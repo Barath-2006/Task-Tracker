@@ -1,0 +1,46 @@
+.home-container {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.home-title {
+  font-size: 36px;
+  color: #288be9;
+  margin-bottom: 10px;
+}
+
+.home-subtitle {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.start-btn {
+  padding: 10px 20px;
+  background-color: #288be9;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-bottom: 40px;
+}
+
+.start-btn:hover {
+  background-color: #1f6fc1;
+}
+
+/* Features */
+.features {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  max-width: 600px;
+  margin: auto;
+}
+
+.feature-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}

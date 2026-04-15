@@ -1,0 +1,117 @@
+/* Page Center */
+.page-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f2f5;
+}
+
+/* Container with animation */
+.container {
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  padding: 25px;
+  /* margin-top: -200px; */
+  border-radius: 12px;
+  position: relative;
+  overflow: hidden;
+  width: 320px;
+
+  /* Smooth shadow */
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+
+  /* Glow animation */
+  animation: glowBox 3s infinite alternate;
+}
+
+/* 🔥 Animated Border */
+.container::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  border-radius: 12px;
+  background: linear-gradient(45deg, #288be9, #3d9ea1, #288be9);
+  z-index: -1;
+  filter: blur(8px);
+  animation: borderRotate 6s linear infinite;
+}
+
+/* Title */
+.title {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* Input box */
+.input-box {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Inputs */
+.input-box input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: 0.3s;
+}
+
+/* Focus effect */
+.input-box input:focus {
+  border-color: #288be9;
+  box-shadow: 0 0 6px rgba(40, 139, 233, 0.5);
+}
+
+/* Button container */
+.btn-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 25px;
+}
+
+/* Button */
+.btn {
+  width: 100%;
+  padding: 10px;
+  background: linear-gradient(45deg, #288be9, #3d9ea1);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover */
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #288be9, 0 0 25px #3d9ea1;
+}
+
+/* Click */
+.btn:active {
+  transform: scale(0.95);
+}
+
+/* Animations */
+@keyframes borderRotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes glowBox {
+  0% {
+    box-shadow: 0 0 10px rgba(40, 139, 233, 0.3);
+  }
+  100% {
+    box-shadow: 0 0 25px rgba(40, 139, 233, 0.7);
+  }
+}
